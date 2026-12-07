@@ -8,7 +8,7 @@ int age = 20;
   } else {
     print('Not an adult');
   }
-  
+
   // b) Display numbers 1 to 3
   for (int number = 1; number <= 3; number++) {
     print(number);
